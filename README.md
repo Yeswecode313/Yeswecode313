@@ -34,7 +34,7 @@ Cyber Security Specialist and bug bounty hunter from Bangladesh. I build securit
 | [PhishingGuard](https://github.com/Yeswecode313/PhishingGuard) | Real-time phishing URL detection using Machine Learning (Python, Scikit-learn, Flask) |
 | [CyberSentinel-IDS](https://github.com/Yeswecode313/CyberSentinel-IDS) | AI-powered Network Intrusion Detection System with real-time traffic analysis (Python) |
 | [Advanced-WordPress-Vulnerability-Scanner](https://github.com/Yeswecode313/Advanced-WordPress-Vulnerability-Scanner-with-Live-CVE-Intelligence) | WordPress vulnerability scanner with live CVE intelligence from NVD (Python) |
-| [BugBountyOS](https://github.com/Yeswecode313/BugBountyOS) | Bug bounty hunting toolkit and automation (Shell) |
+| [BugBountyOS](https://github.com/Yeswecode313/BugBountyOS-toolkit) | Bug bounty hunting toolkit and automation (Shell) |
 | [microfinance-loan-mis-laravel](https://github.com/Yeswecode313/microfinance-loan-mis-laravel) | Microfinance Loan Management / MIS system for NGOs (PHP 8.3, Laravel 12, MySQL 8) — 🚧 work in progress |
 
 ## 🔭 Current Focus
