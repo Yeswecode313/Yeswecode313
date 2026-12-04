@@ -17,7 +17,7 @@ Software Engineer — microfinance & financial-inclusion systems (Laravel / PHP 
 
 | Project | Description |
 | --- | --- |
-| [**microfinance-loan-mis-laravel**](https://github.com/Yeswecode313/microfinance-loan-mis-laravel) | Microfinance Loan Management & MIS — Laravel 12. A functional microfinance management application for NGO operations in Bangladesh. Member/KYC, loan lifecycle, savings/DPS, collections, double-entry ledger, branch MIS and head-office reporting. Status: working application — Phase 1 & 2 complete; MySQL production-readiness verification in progress. PHP 8.3 · Laravel 12 · MySQL 8 · SQLite · Pest/PHPUnit |
+| [**Microfinance-Loan-MIS-Laravel**](https://github.com/Yeswecode313/Microfinance-Loan-MIS-Laravel) | Microfinance Loan Management & MIS — Laravel 12. A functional microfinance management application for NGO operations in Bangladesh. Member/KYC, loan lifecycle, savings/DPS, collections, double-entry ledger, branch MIS and head-office reporting. Status: working application — Phase 1 & 2 complete; MySQL production-readiness verification in progress. PHP 8.3 · Laravel 12 · MySQL 8 · SQLite · Pest/PHPUnit |
 
 ### Security projects (forks of my own earlier work)
 
