@@ -9,7 +9,7 @@ Software Engineer — microfinance & financial-inclusion systems (Laravel / PHP 
 - 🎓 **B.Sc. in Computer Science & Engineering**, Bangladesh University, Dhaka (2016–2020) — CGPA 3.56/4.00
 - 🏫 **Senior Digital Marketing & Cyber Security Trainer**, e-Learning and Earning Ltd. (Government of Bangladesh — Department of Youth Development), Feb 2023–Present
 - 🖥️ **IT Officer**, 4G Light House, Dhaka, Feb 2019–Nov 2022
-- 🎖️ **NSDA Level-4 Certified Trainer** — the highest national trainer certification in Bangladesh
+- 🎖️ **NSDA Level-4 & Level-3 certified** — Digital Marketing for Freelancing
 
 ## 📌 Portfolio Projects
 
@@ -47,7 +47,6 @@ These four repositories are forks of my earlier work on my other GitHub account,
 ### Senior Digital Marketing & Cyber Security Trainer
 **e-Learning and Earning Ltd.** — Government of Bangladesh, Department of Youth Development — Feb 2023–Present
 - Train 300+ youths in digital marketing and cybersecurity; 95%+ certification success rate.
-- Hold NSDA Level-4 Certified Trainer credentials.
 
 ### IT Officer
 **4G Light House** — Feb 2019–Nov 2022
@@ -60,7 +59,8 @@ These four repositories are forks of my earlier work on my other GitHub account,
 
 ## 🎖️ Certification
 
-- NSDA Level-4 Certified Trainer
+- NSDA Level-4 — Digital Marketing for Freelancing (Oct 2024–Oct 2029)
+- NSDA Level-3 — Digital Marketing for Freelancing (May 2024–May 2029)
 
 ## 🔭 Current Focus
 
